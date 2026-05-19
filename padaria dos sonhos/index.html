@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Padaria dos Sonhos — Melhores pães e doces da cidade. Site acessível com HTML semântico, CSS e JavaScript." />
+  <title>Padaria dos Sonhos | Melhores pães e doces da cidade</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Padaria dos Sonhos - Página inicial">
+        <span class="logo-emoji" aria-hidden="true"></span>
+        <header>
+          <a href="index.html"><img src="img/logo.PNG" alt="Padaria dos Sonhos" width="250px" height="150px"></a>
+      
+
+  </header>
+  </a>
+  <nav aria-label="Navegação principal">
+    <ul class="nav-list">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="#delivery">Delivery</a></li>
+    </ul>
+  </nav>
+  </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- CARROSSEL -->
+    <section class="carossel-container">
+      <div class="slide fade">
+        <img src="img/banner1.png" alt="Promoção 1">
+        <div class="caption"></div>
+      </div>
+      <div class="slide fade">
+        <img src="img/banner2.PNG" alt="Promoção 2">
+        <div class="caption">Os melhores vinhos</div>
+      </div>
+      <div class="slide fade">
+        <img src="img/banner3.PNG" alt="Promoção 3">
+        <div class="caption">Buffet</div>
+      </div>
+
+      <button class="prev" onclick="plusSlides(-1)">&#10094;</button>
+      <button class="next" onclick="plusSlides(1)">&#10095;</button>
+
+      <div class="dots-container">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container">
+        <h1 id="hero-titulo">Padaria dos Sonhos</h1>
+        <p class="hero-tagline">Os melhores pães e doces da cidade</p>
+        <a href="#cardapio" class="btn btn-primary">Ver cardápio</a>
+      </div>
+
+
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" aria-labelledby="sobre-titulo" class="section">
+      <div class="container">
+        <h2 id="sobre-titulo">Sobre nós</h2>
+        <p>A Padaria dos Sonhos surgiu de um desejo simples: transformar a experiência de ir à padaria em um momento
+          de pura alegria.
+          Depois de vivenciarmos atendimentos que deixavam a desejar, decidimos que faríamos diferente. Unimos a
+          paixão pela panificação com um atendimento impecável para criar a melhor padaria de São Paulo.
+          Aqui, o respeito pelo cliente é tão sagrado quanto o nosso pão quentinho.</p>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio" aria-labelledby="cardapio-titulo" class="section section-alt">
+      <div class="container">
+        <h2 id="cardapio-titulo">Nosso cardápio</h2>
+        <p class="section-intro">Escolha seus favoritos. Use os botões para adicionar ao pedido.</p>
+
+        <div class="cards-grid" role="list">
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/bolos.jpg" alt="Bolos" width="150" height="100">
+            </div>
+            <h3>Bolos</h3>
+            <p>Bolos deliciosos e artesanais, feitos com ingredientes de qualidade.</p>
+            <p class="price">R$ <span>75,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Bolo ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/baguete.jpg" alt="Baguetes" width="150" height="100">
+            </div>
+            <h3>Baguetes</h3>
+            <p>Baguetes frescos e crocantes, perfeitos para um lanche rápido e saboroso.</p>
+            <p class="price">R$ <span>25,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Baguete ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/cafe.jpg" alt="Cafés" width="150" height="100">
+            </div>
+            <h3>Cafés</h3>
+            <p>Cafés artesanais, preparados com grãos de qualidade e servidos com carinho.</p>
+            <p class="price">R$ <span>15,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Café ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/paodequeijo.jpg" alt="Pão de Queijo" width="150" height="100">
+            </div>
+            <h3>Pão de Queijo</h3>
+            <p>Pão de queijo fresco e saboroso, perfeito para um lanche rápido e saboroso.</p>
+            <p class="price">R$ <span>7,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Pão de Queijo ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/salgados.jpg" alt="Salgados" width="150" height="100">
+            </div>
+            <h3>Salgados</h3>
+            <p>Salgados saborosos e quentinhos, perfeitos para um lanche rápido e saboroso.</p>
+            <p class="price">R$ <span>10,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Salgado ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/sonhos.jpg" alt="Sonhos" width="150" height="100">
+            </div>
+            <h3>Sonho</h3>
+            <p>Os sonhos mais deliciosos, feitos com ingredientes de qualidade.</p>
+            <p class="price">R$ <span>12,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Sonho ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/vinhos.jpg" alt="Vinhos" width="150" height="100">
+            </div>
+            <h3>Vinhos</h3>
+            <p>Uma seleção de vinhos de qualidade, perfeitos para acompanhar suas refeições.</p>
+            <p class="price">R$ <span>35,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Vinho ao pedido">Adicionar</button>
+          </article>
+
+          <article class="card">
+            <div class="card-emoji" aria-hidden="true">
+              <img src="img/tabuafrios.jpg" alt="Frios" width="150" height="100">
+            </div>
+            <h3>Frios</h3>
+            <p>Uma seleção de frios de qualidade, perfeitos para acompanhar suas refeições.</p>
+            <p class="price">R$ <span>8,00</span></p>
+            <button type="button" class="btn-add" aria-label="Adicionar Frios ao pedido">Adicionar</button>
+          </article>
+
+        </div>
+
+        <div class="pedido-box" role="status" aria-live="polite" aria-atomic="true">
+          <strong>Pedido:</strong> <span id="contador-pedido">0</span> item(ns)
+        </div>
+
+
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="contato" aria-labelledby="contato-titulo" class="section">
+      <div class="container">
+        <h2 id="contato-titulo">FeedBack</h2>
+        <form class="form" novalidate>
+          <div class="form-row">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" required aria-required="true" />
+          </div>
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required aria-required="true" />
+          </div>
+          <div class="form-row">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required aria-required="true"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <p class="form-feedback" role="alert" aria-live="assertive" id="form-feedback"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FALE CONOSCO -->
+    <section id="fale-conosco" aria-labelledby="fale-conosco-titulo" class="section">
+      <div class="container">
+        <h2 id="fale-conosco-titulo">Fale Conosco</h2>
+        <p>Tire suas dúvidas, faça pedidos. Atendimento rápido pelo WhatsApp!</p>
+        <a href="https://wa.me/+551199321206" class="whatsapp-btn">
+          <i class="fab fa-whatsapp"></i>
+          <span>Chamar no WhatsApp</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Padaria dos Sonhos. — Web Design Híbrido.
+                                        Criado pela empresa Marketing SEIN.                                                                                                                                                                                                                                                                                                                                                                                                                         
+                                        Colaboradoras: Emily Kemel, Isabelle Santos, Nicolly Fernandes.</p>
+    </div>
+  </footer>
+
+  <script src="js/carrossel.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
